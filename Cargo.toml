@@ -1,0 +1,10 @@
+[package]
+name = "d2l3"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0"
+flate2 = "1.1"
+tch = "0.23"
+ureq = "3.3"
